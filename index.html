@@ -24,6 +24,21 @@
         --accent: #38bdf8;
         --border: #334155;
       }
+      .download-btn {
+      display: inline-block;
+      margin: 0.5rem 0 1.25rem;
+      padding: 0.75rem 1.5rem;
+      background: var(--accent);
+      color: #ffffff;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: opacity 0.2s ease, transform 0.15s ease;
+      }
+      .download-btn:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+      }
     }
     * { box-sizing: border-box; }
     body {
@@ -63,6 +78,14 @@
       margin: 0 0 1.5rem;
       color: var(--muted);
     }
+    <a
+    class="download-btn"
+    href="https://play.google.com/store/apps/details?id=com.MYSTR.watermazesliders"
+    target="_blank"
+    rel="noopener noreferrer"
+    >
+    Get Water Maze on Google Play
+    </a>
     .links {
       display: flex;
       flex-wrap: wrap;
