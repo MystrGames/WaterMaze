@@ -24,21 +24,6 @@
         --accent: #38bdf8;
         --border: #334155;
       }
-      .download-btn {
-      display: inline-block;
-      margin: 0.5rem 0 1.25rem;
-      padding: 0.75rem 1.5rem;
-      background: var(--accent);
-      color: #ffffff;
-      font-weight: 600;
-      text-decoration: none;
-      border-radius: 8px;
-      transition: opacity 0.2s ease, transform 0.15s ease;
-      }
-      .download-btn:hover {
-      opacity: 0.92;
-      transform: translateY(-1px);
-      }
     }
     * { box-sizing: border-box; }
     body {
@@ -78,14 +63,21 @@
       margin: 0 0 1.5rem;
       color: var(--muted);
     }
-    <a
-    class="download-btn"
-    href="https://play.google.com/store/apps/details?id=com.MYSTR.watermazesliders"
-    target="_blank"
-    rel="noopener noreferrer"
-    >
-    Get Water Maze on Google Play
-    </a>
+    .download-btn {
+      display: inline-block;
+      margin: 0.25rem 0 1.25rem;
+      padding: 0.75rem 1.5rem;
+      background: #0284c7;
+      color: #ffffff;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: opacity 0.2s ease, transform 0.15s ease;
+    }
+    .download-btn:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
     .links {
       display: flex;
       flex-wrap: wrap;
@@ -121,22 +113,30 @@
 </head>
 <body>
   <main>
-  <img src="water-maze-icon.png" alt="Water Maze game icon" style="width: 96px; max-width: 100%; height: auto; object-fit: contain; margin-bottom: 0.75rem;" />
-  <h1>Water Maze</h1>
-  <p class="brand">by MYSTR Games</p>
-  <img src="mystr-logo.png" alt="MYSTR Games logo" style="width: 140px; max-width: 100%; height: auto; object-fit: contain; margin-bottom: 1.25rem;" />
-  <p>
-    Guide water from the bucket to the tank through sliding maze puzzles, collect seeds, grow trees, and climb the leaderboards.
-  </p>
-  <div class="links">
-    <a href="privacy-policy.html">Privacy Policy</a>
-    <a href="terms-of-use.html">Terms of Use</a>
-    <a href="data-deletion.html">Data Deletion</a>
-  </div>
-  <footer>
-    Support: <a href="mailto:mystrgaming9@gmail.com">mystrgaming9@gmail.com</a><br />
-    &copy; 2026 MYSTR Games All rights reserved.
-  </footer>
-</main>
+    <img src="water-maze-icon.png" alt="Water Maze game icon" style="width: 96px; max-width: 100%; height: auto; object-fit: contain; margin-bottom: 0.75rem;" />
+    <h1>Water Maze</h1>
+    <p class="brand">by MYSTR Games</p>
+    <img src="mystr-logo.png" alt="MYSTR Games logo" style="width: 140px; max-width: 100%; height: auto; object-fit: contain; margin-bottom: 1.25rem;" />
+    <p>
+      Guide water from the bucket to the tank through sliding maze puzzles, collect seeds, grow trees, and climb the leaderboards.
+    </p>
+    <a
+      class="download-btn"
+      href="https://play.google.com/store/apps/details?id=com.MYSTR.watermazesliders"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Get Water Maze on Google Play
+    </a>
+    <div class="links">
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-of-use.html">Terms of Use</a>
+      <a href="data-deletion.html">Data Deletion</a>
+    </div>
+    <footer>
+      Support: <a href="mailto:mystrgaming9@gmail.com">mystrgaming9@gmail.com</a><br />
+      &copy; 2026 MYSTR Games All rights reserved.
+    </footer>
+  </main>
 </body>
 </html>
