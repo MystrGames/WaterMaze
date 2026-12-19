@@ -6,167 +6,288 @@
   <title>Privacy Policy — Water Maze</title>
   <style>
     :root {
-      color-scheme: light dark;
-      --bg: #f8fafc;
-      --card: #ffffff;
+      --bg: #f4f7f9;
+      --surface: #ffffff;
       --text: #1e293b;
-      --muted: #64748b;
-      --accent: #0284c7;
+      --muted: #475569;
+      --accent: #0369a1;
+      --accent-soft: #e0f2fe;
       --border: #e2e8f0;
     }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0f172a;
-        --card: #1e293b;
-        --text: #f1f5f9;
-        --muted: #94a3b8;
-        --accent: #38bdf8;
-        --border: #334155;
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
+
+    * {
+      box-sizing: border-box;
       margin: 0;
-      padding: 2rem 1rem;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
       color: var(--text);
       line-height: 1.65;
+      padding: 24px 16px 48px;
     }
-    main {
+
+    .container {
       max-width: 780px;
       margin: 0 auto;
-      background: var(--card);
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 2rem 2.25rem;
+      border-radius: 14px;
+      padding: 36px 32px;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.05);
     }
-    h1 {
-      margin: 0 0 0.25rem;
-      font-size: 1.9rem;
-      line-height: 1.25;
-    }
-    .updated {
-      margin: 0 0 1.75rem;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-    h2 {
-      margin: 1.75rem 0 0.5rem;
-      font-size: 1.25rem;
+
+    header {
       border-bottom: 1px solid var(--border);
-      padding-bottom: 0.35rem;
+      padding-bottom: 18px;
+      margin-bottom: 24px;
     }
-    h3 {
-      margin: 1.15rem 0 0.4rem;
-      font-size: 1.05rem;
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 6px;
     }
-    p { margin: 0.5rem 0 0.85rem; }
-    ul {
-      margin: 0.4rem 0 1rem;
-      padding-left: 1.4rem;
-    }
-    li { margin-bottom: 0.35rem; }
-    a { color: var(--accent); }
-    footer {
-      margin-top: 2rem;
-      padding-top: 1rem;
-      border-top: 1px solid var(--border);
+
+    .updated {
       font-size: 0.9rem;
       color: var(--muted);
+    }
+
+    h2 {
+      font-size: 1.18rem;
+      font-weight: 650;
+      color: #0f172a;
+      margin-top: 26px;
+      margin-bottom: 10px;
+    }
+
+    h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-top: 14px;
+      margin-bottom: 6px;
+    }
+
+    p {
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+
+    ul {
+      margin: 8px 0 14px 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .callout {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      font-size: 0.95rem;
+      color: #0c4a6e;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: #f1f5f9;
+      padding: 2px 5px;
+      border-radius: 4px;
+      color: #0f172a;
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.94rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 24px 18px;
+      }
+
+      h1 {
+        font-size: 1.45rem;
+      }
     }
   </style>
 </head>
 <body>
-  <main>
-    <h1>Privacy Policy for Water Maze</h1>
-    <p class="updated">Last Updated: December 11, 2026</p>
+  <main class="container">
+    <header>
+      <h1>Privacy Policy for Water Maze</h1>
+      <p class="updated"><strong>Last Updated:</strong> December 19, 2026</p>
+    </header>
 
-    <h2>Introduction</h2>
-    <p>
-      Water Maze ("the App") is an interactive puzzle game where players guide water from a bucket to a tank through maze-based challenges.
-    </p>
-    <p>
-      This Privacy Policy explains how information may be collected, used, and protected when you use the App.
-    </p>
+    <section>
+      <h2>Introduction</h2>
+      <p>
+        Water Maze (&ldquo;the App&rdquo;), developed by MYSTR Games, is an interactive puzzle game where players guide water from a bucket to a tank through maze-based challenges.
+      </p>
+      <p>
+        This Privacy Policy explains how information may be accessed, collected, used, stored, shared, and protected when you use the App, including information received through Google Play Games Services and other Google APIs.
+      </p>
+    </section>
 
-    <h2>Information We Collect</h2>
+    <section>
+      <h2>Information We Collect</h2>
 
-    <h3>Automatically Collected Information</h3>
-    <p>The App may collect certain information automatically through Google Play services and analytics providers, including:</p>
-    <ul>
-      <li>Device type and model</li>
-      <li>Operating system version</li>
-      <li>App performance and crash information</li>
-      <li>General usage statistics</li>
-      <li>Advertising identifiers (if advertisements are displayed)</li>
-      <li>Approximate location / country code (when location permission is granted, or inferred from SIM, network, or device locale settings) used to display regional/local leaderboards</li>
-      <li>Game progress, scores, streaks, and leaderboard statistics (associated with your Google Play Games player ID and display name when cloud sync is enabled)</li>
-      <li>In-app purchase transaction identifiers and purchase status (processed via Google Play Billing; payment card details are never stored by the App)</li>
-    </ul>
+      <h3>Automatically Collected Information</h3>
+      <p>The App may collect or access certain information automatically through Google Play services, device APIs, and third-party providers, including:</p>
+      <ul>
+        <li>Device type and model</li>
+        <li>Operating system version</li>
+        <li>App performance and crash information</li>
+        <li>General usage statistics</li>
+        <li>Advertising identifiers (used when advertisements are displayed)</li>
+        <li>Approximate location / country code (when location permission is granted, or inferred from SIM, network, or device locale settings), used to display regional/local leaderboards</li>
+        <li>Game progress, scores, streaks, achievements, and leaderboard statistics (associated with your Google Play Games player ID and display name when cloud sync is enabled)</li>
+        <li>In-app purchase transaction identifiers and purchase status (processed via Google Play Billing; payment card details are never stored by the App)</li>
+      </ul>
 
-    <h3>Information You Provide</h3>
-    <p>The App does not require users to create an account or submit personal information to play.</p>
+      <h3>Information You Provide</h3>
+      <p>
+        The App does not require users to create a separate account or submit personal contact information to play. You can also pause or resume cloud synchronization at any time using the <strong>Cloud Sync</strong> toggle inside the App&rsquo;s menu.
+      </p>
+    </section>
 
-    <h2>How We Use Information</h2>
-    <p>Information may be used to:</p>
-    <ul>
-      <li>Provide and maintain the App</li>
-      <li>Improve gameplay and user experience</li>
-      <li>Monitor performance and stability</li>
-      <li>Diagnose and fix technical issues</li>
-      <li>Analyze usage trends</li>
-      <li>Sync cloud game progress, achievements, and global/regional leaderboards</li>
-      <li>Process and deliver optional in-app purchases (such as Common Tree packs)</li>
-    </ul>
+    <section>
+      <h2>How We Use Information</h2>
+      <p>Information may be used to:</p>
+      <ul>
+        <li>Provide, operate, and maintain the App</li>
+        <li>Improve gameplay and user experience</li>
+        <li>Monitor performance and stability</li>
+        <li>Diagnose and fix technical issues</li>
+        <li>Analyze general usage trends</li>
+        <li>Sync cloud game progress, achievements, and global/regional leaderboards</li>
+        <li>Process and deliver optional in-app purchases (such as Common Tree packs)</li>
+      </ul>
+    </section>
 
-    <h2>Advertising</h2>
-    <p>If the App displays advertisements, advertising partners may use advertising identifiers to provide and measure ads.</p>
+    <section>
+      <h2>Google User Data &amp; Limited Use Compliance</h2>
+      <div class="callout">
+        Water Maze&rsquo;s use and transfer of information received from Google APIs and Google Play Games Services will adhere to applicable Google API Services User Data Policy requirements, including the <strong>Limited Use</strong> requirements.
+      </div>
+      <p>Specifically, Google user data (such as your Google Play Games player ID and display name):</p>
+      <ul>
+        <li>Is used strictly to provide and maintain disclosed user-facing game features (cloud save snapshots, achievements, and global/regional leaderboards).</li>
+        <li>Is <strong>not</strong> used to serve or target personalized advertisements, and is <strong>not</strong> sold to third parties or data brokers.</li>
+        <li>Is <strong>not</strong> transferred to third parties except as necessary to provide the game&rsquo;s disclosed functionality (such as hosting cloud leaderboard records in Supabase), comply with applicable law, or protect the security of the App.</li>
+      </ul>
+    </section>
 
-    <h2>Third-Party Services</h2>
-    <p>The App may use third-party services such as:</p>
-    <ul>
-      <li>Google Play Services</li>
-      <li>Google Play Games Services (if enabled)</li>
-      <li>Google AdMob (if enabled)</li>
-      <li>Firebase Analytics (if enabled)</li>
-      <li>Firebase Crashlytics (if enabled)</li>
-      <li>Google Play Billing (for optional in-app purchases)</li>
-      <li>Supabase (for cloud leaderboard and score storage)</li>
-    </ul>
-    <p>These services may collect information in accordance with their own privacy policies.</p>
+    <section>
+      <h2>Cloud Storage, Data Retention &amp; Deletion</h2>
+      <p>
+        When <strong>Cloud Sync</strong> is enabled, game progress is saved to your Google Play Games cloud snapshot, and leaderboard records are stored in our <strong>Supabase</strong> database (table <code>public.player_scores</code>) using the following fields:
+      </p>
+      <ul>
+        <li><code>player_id</code> (Google Play Games player ID)</li>
+        <li><code>player_name</code> (Google Play Games display name)</li>
+        <li><code>country</code> (two-letter country code for regional leaderboards)</li>
+        <li><code>week_key</code> (current ISO week identifier for weekly resets)</li>
+        <li><code>total_trees</code>, <code>max_streak</code>, <code>highest_level</code>, and <code>updated_at</code></li>
+      </ul>
+      <p>
+        <strong>Retention:</strong> Local game data remains on your device until you clear App storage, reset progress, or uninstall the App. Cloud leaderboard records and Play Games snapshots are retained while Cloud Sync is active so your progress and rankings remain available.
+      </p>
+      <p>
+        <strong>Deletion:</strong> You may pause Cloud Sync inside the App at any time. To request deletion of your cloud leaderboard data, visit our <a href="data-deletion.html">Account &amp; Data Deletion Request</a> page or email us at <a href="mailto:mystrgaming9@gmail.com">mystrgaming9@gmail.com</a>. Deletion requests are processed within <strong>7 business days</strong>.
+      </p>
+    </section>
 
-    <h2>Data Sharing</h2>
-    <p>We do not sell users' personal information.</p>
-    <p>Information may be shared with service providers solely for:</p>
-    <ul>
-      <li>Analytics</li>
-      <li>Crash reporting</li>
-      <li>Advertising services</li>
-      <li>Legal compliance requirements</li>
-      <li>Cloud leaderboard and game-progress hosting</li>
-      <li>In-app purchase processing through Google Play</li>
-    </ul>
+    <section>
+      <h2>Advertising</h2>
+      <p>
+        The App displays optional rewarded advertisements and interstitial advertisements via Google AdMob. Advertising partners may use advertising identifiers to provide, cap, and measure ads in accordance with their own privacy policies and your device settings.
+      </p>
+    </section>
 
-    <h2>Data Security</h2>
-    <p>Reasonable measures are taken to protect information from unauthorized access, disclosure, or misuse.</p>
+    <section>
+      <h2>Third-Party Services</h2>
+      <p>The App uses the following third-party services, each of which handles information in accordance with its own privacy policy:</p>
+      <ul>
+        <li>Google Play Services</li>
+        <li>Google Play Games Services v2 (for sign-in, achievements, cloud snapshots, and leaderboards when Cloud Sync is enabled)</li>
+        <li>Google AdMob (for rewarded and milestone advertisements)</li>
+        <li>Google Play Billing (for optional in-app purchases)</li>
+        <li>Supabase (for cloud leaderboard and score storage)</li>
+        <li>Firebase Analytics / Firebase Crashlytics (if enabled in a release build for analytics and crash diagnostics)</li>
+      </ul>
+    </section>
 
-    <h2>Children's Privacy</h2>
-    <p>The App is intended for a general audience. We do not knowingly collect personally identifiable information from children.</p>
-    <p>If you believe a child has provided personal information, please contact us so appropriate action can be taken.</p>
+    <section>
+      <h2>Data Sharing</h2>
+      <p>We do not sell users&rsquo; personal information. Information may be shared with service providers solely for:</p>
+      <ul>
+        <li>Analytics and crash reporting</li>
+        <li>Advertising services</li>
+        <li>Cloud leaderboard and game-progress hosting</li>
+        <li>In-app purchase processing through Google Play</li>
+        <li>Legal compliance requirements</li>
+      </ul>
+    </section>
 
-    <h2>Changes to This Privacy Policy</h2>
-    <p>We may update this Privacy Policy periodically. Any changes will be posted on this page with an updated revision date.</p>
+    <section>
+      <h2>Data Security</h2>
+      <p>
+        Reasonable technical and organizational measures are taken to protect information from unauthorized access, disclosure, alteration, or misuse, including encrypted HTTPS connections for cloud leaderboard requests.
+      </p>
+    </section>
 
-    <h2>Contact Us</h2>
-    <p>For questions about this Privacy Policy, please contact:</p>
-    <p>
-      <strong>Developer:</strong> MYSTR Games<br />
-      <strong>Email:</strong> <a href="mailto:mystrgaming9@gmail.com">mystrgaming9@gmail.com</a>
-    </p>
+    <section>
+      <h2>Children&rsquo;s Privacy</h2>
+      <p>
+        The App is intended for a general audience. We do not knowingly collect personally identifiable information from children. If you believe a child has provided personal information, please contact us so appropriate action can be taken promptly.
+      </p>
+    </section>
+
+    <section>
+      <h2>Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy periodically to reflect changes in the App, its third-party services, or how Google user data is handled. Any updates will be posted on this page with a revised &ldquo;Last Updated&rdquo; date.
+      </p>
+    </section>
+
+    <section>
+      <h2>Contact Us</h2>
+      <p>
+        For questions about this Privacy Policy or data requests, please contact:<br />
+        <strong>Developer:</strong> MYSTR Games<br />
+        <strong>Email:</strong> <a href="mailto:mystrgaming9@gmail.com">mystrgaming9@gmail.com</a>
+      </p>
+    </section>
 
     <footer>
       <a href="index.html">&larr; Back to Water Maze Home</a>
+      <a href="terms-of-use.html">Terms of Use</a>
+      <a href="data-deletion.html">Data Deletion Request</a>
     </footer>
   </main>
 </body>
